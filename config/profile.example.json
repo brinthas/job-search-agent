@@ -1,0 +1,69 @@
+{
+  "name": "Your Name",
+  "title": "AI/ML Engineer",
+  "years_experience": 3,
+
+  "target_roles": [
+    "AI Engineer",
+    "ML Engineer",
+    "Machine Learning Engineer",
+    "GenAI Engineer",
+    "LLM Engineer",
+    "AI Developer",
+    "Data Scientist"
+  ],
+
+  "title_keywords": [
+    "ai", "ml", "machine learning", "llm", "genai", "generative",
+    "nlp", "deep learning", "computer vision", "data scientist",
+    "data science", "applied scientist", "mlops", "rag"
+  ],
+
+  "skills": [
+    "Python", "FastAPI", "SQL", "PostgreSQL", "Docker", "REST API",
+    "LangChain", "LangGraph", "RAG", "LLM", "Llama", "Qwen", "vLLM", "Ollama",
+    "FAISS", "ChromaDB", "Vector Database", "Embeddings", "Sentence Transformers",
+    "Reranking", "Prompt Engineering", "AWS", "AWS Bedrock", "AWS Lambda",
+    "OCR", "PaddleOCR", "Tesseract", "OpenCV", "MLflow", "Redis"
+  ],
+
+  "exploring_skills": [
+    "Spark", "PySpark", "Snowflake", "Databricks", "Airflow", "dbt", "Neo4j", "Azure"
+  ],
+
+  "experience_highlights": [
+    "Built a production RAG system with LangChain, FAISS, ChromaDB and cross-encoder reranking",
+    "Deployed a Llama 3.1 chatbot on AWS Bedrock and Lambda",
+    "Built a bilingual Arabic/English OCR pipeline with PaddleOCR that cut document validation from months to a day",
+    "Built a product-code mapper using Qwen 3-4B served with vLLM",
+    "Designed natural-language search with Redis semantic caching"
+  ],
+
+  "experience": {
+    "min_years": 2,
+    "max_years": 3,
+    "stretch_years": 0,
+    "_note": "A posting passes when its stated requirement overlaps [min_years, max_years + stretch_years]. Postings that state no requirement are kept."
+  },
+
+  "locations": {
+    "cities": ["Chennai", "Bengaluru", "Bangalore", "Hyderabad"],
+    "countries": ["India"],
+    "allow_remote": true,
+    "remote_regions": ["India", "APAC", "Asia", "Asia Pacific", "Anywhere", "Worldwide", "Global"],
+    "strict_cities": true,
+    "keep_unknown": true,
+    "_note": "strict_cities drops onsite roles in other Indian cities (e.g. 'Pune, India'). keep_unknown keeps postings with no usable location."
+  },
+
+  "exclude_title_terms": [
+    "staff", "principal", "lead", "head", "director", "manager", "vp",
+    "vice president", "chief", "architect", "distinguished",
+    "intern", "internship", "trainee", "fresher", "apprentice"
+  ],
+
+  "soft_title_terms": ["senior", "sr"],
+  "_soft_title_note": "Titles with these words are kept only if the description states an experience requirement that fits your range.",
+
+  "exclude_keywords": ["unpaid", "commission only"]
+}

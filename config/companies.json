@@ -1,0 +1,17 @@
+{
+  "_note": "Starter list of public job boards. Slugs change over time: run `python -m job_agent validate-boards` and remove the ones that report not_found.",
+
+  "greenhouse": [
+    "anthropic", "databricks", "mongodb", "stripe", "cloudflare", "gitlab",
+    "elastic", "twilio", "okta", "coinbase", "airbnb", "phonepe", "groww",
+    "browserstack", "rubrik", "postman", "sprinklr", "hackerrank"
+  ],
+
+  "lever": [
+    "palantir", "atlassian", "spotify", "cred", "meesho"
+  ],
+
+  "ashby": [
+    "openai", "cohere", "perplexity", "notion", "ramp", "deel"
+  ]
+}

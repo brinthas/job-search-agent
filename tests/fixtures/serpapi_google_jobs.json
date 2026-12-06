@@ -1,0 +1,28 @@
+{
+  "search_metadata": {"status": "Success"},
+  "jobs_results": [
+    {
+      "title": "Machine Learning Engineer",
+      "company_name": "Acme",
+      "location": "Bengaluru, Karnataka, India",
+      "via": "LinkedIn",
+      "description": "Build RAG services in Python. 2-4 years of experience.",
+      "detected_extensions": {"posted_at": "3 days ago", "schedule_type": "Full-time"},
+      "apply_options": [
+        {"title": "LinkedIn", "link": "https://www.linkedin.com/jobs/view/123"},
+        {"title": "Acme Careers", "link": "https://boards.greenhouse.io/acme/jobs/1001"}
+      ],
+      "job_id": "serp-1"
+    },
+    {
+      "title": "GenAI Developer",
+      "company_name": "Zeta",
+      "location": "Hyderabad, Telangana, India",
+      "via": "Naukri",
+      "description": "Freshers welcome, 0-1 years of experience with Python.",
+      "detected_extensions": {"posted_at": "1 day ago"},
+      "apply_options": [{"title": "Naukri", "link": "https://www.naukri.com/job-listings-genai-developer-zeta-2"}],
+      "job_id": "serp-2"
+    }
+  ]
+}

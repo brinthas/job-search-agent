@@ -1,0 +1,46 @@
+[
+  {
+    "id": "b-1",
+    "text": "LLM Engineer",
+    "hostedUrl": "https://jobs.lever.co/beta/b-1",
+    "applyUrl": "https://jobs.lever.co/beta/b-1/apply",
+    "createdAt": 1764547200000,
+    "workplaceType": "hybrid",
+    "categories": {"location": "Chennai", "allLocations": ["Chennai"], "team": "Applied AI", "commitment": "Full-time"},
+    "descriptionPlain": "Own our LLM serving stack and agent workflows.",
+    "lists": [
+      {"text": "Requirements", "content": "<li>3+ years of experience building ML systems</li><li>Python, vLLM, Ollama, LangGraph</li><li>Vector databases such as ChromaDB</li>"}
+    ],
+    "additionalPlain": "We sponsor certifications."
+  },
+  {
+    "id": "b-2",
+    "text": "Senior AI Engineer",
+    "hostedUrl": "https://jobs.lever.co/beta/b-2",
+    "createdAt": 1764547200000,
+    "workplaceType": "onsite",
+    "categories": {"location": "Hyderabad", "allLocations": ["Hyderabad"], "team": "AI"},
+    "descriptionPlain": "Lead AI projects end to end.",
+    "lists": [{"text": "You have", "content": "<li>5+ years of experience in machine learning</li>"}]
+  },
+  {
+    "id": "b-3",
+    "text": "Senior Machine Learning Engineer",
+    "hostedUrl": "https://jobs.lever.co/beta/b-3",
+    "createdAt": 1764547200000,
+    "workplaceType": "onsite",
+    "categories": {"location": "Bangalore", "allLocations": ["Bangalore"], "team": "ML"},
+    "descriptionPlain": "Experience: 3-5 years. Python, PyTorch, MLflow, Docker, SQL.",
+    "lists": []
+  },
+  {
+    "id": "b-4",
+    "text": "ML Intern",
+    "hostedUrl": "https://jobs.lever.co/beta/b-4",
+    "createdAt": 1764547200000,
+    "workplaceType": "onsite",
+    "categories": {"location": "Chennai", "allLocations": ["Chennai"]},
+    "descriptionPlain": "Six-month internship.",
+    "lists": []
+  }
+]
